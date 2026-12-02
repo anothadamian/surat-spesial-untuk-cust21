@@ -984,9 +984,10 @@ body:has(#intro[hidden]) .hero-decor {
   }
   .intro-copy h1 {
     margin-bottom: 16px;
-    font-size: clamp(3.2rem, 15vw, 4.35rem);
-    line-height: .88;
+    font-size: clamp(2.2rem, 12vw, 4.35rem);
+    line-height: .98;
   }
+  .intro-copy h1 .title-line { white-space: normal; }
   .intro-copy > p:not(.eyebrow) {
     margin-bottom: 14px;
     padding-right: 4px;
@@ -1059,7 +1060,7 @@ body:has(#intro[hidden]) .hero-decor {
   .intro-copy { max-height: calc(100svh - 96px); padding: 24px 19px 20px; }
   .intro-copy::before { display: none; }
   .intro-copy .eyebrow { margin-bottom: 11px; }
-  .intro-copy h1 { margin-bottom: 11px; font-size: clamp(2.85rem, 13.5vw, 3.75rem); }
+  .intro-copy h1 { margin-bottom: 11px; }
   .intro-copy > p:not(.eyebrow) { margin-bottom: 9px; font-size: .82rem; line-height: 1.38; }
   .intro-detail { margin-top: 7px; }
   .intro-copy .primary-button { margin-top: 7px; }
