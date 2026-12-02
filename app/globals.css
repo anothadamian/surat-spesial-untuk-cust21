@@ -1191,7 +1191,7 @@ h1 em, .story-hero em, .scene-heading h2 span, .reflex-copy h2 span { color: #bc
   .backdrop-flower-bottom { left: -34%; }
 }
 @media (max-width: 600px) {
-  .postcard::after { content: 'besties ♡'; color: #a66f16; }
+  .postcard::after { content: 'bestie ♡'; color: #a66f16; }
   .transition-flower { width: clamp(145px, 28vmax, 230px); }
 }
 .floating-bouquet img { height: auto; }
@@ -1605,23 +1605,20 @@ h1 em, .story-hero em, .scene-heading h2 span, .reflex-copy h2 span { color: #bc
 
 @media (min-width: 821px) {
   .photo-river {
-    width: min(100%, 1080px);
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    display: flex;
+    width: min(100%, 820px);
+    flex-wrap: wrap;
+    justify-content: center;
     gap: clamp(16px, 2vw, 28px);
-    align-items: center;
   }
   .memory-card,
   .memory-card:nth-child(n) {
-    width: 100%;
+    width: calc((100% - 2 * clamp(16px, 2vw, 28px)) / 3);
     height: auto;
     min-height: 0;
     aspect-ratio: 3 / 5;
     margin: 0;
   }
-  .memory-card:nth-child(1) { transform: translateY(4px) rotate(-1.3deg); }
-  .memory-card:nth-child(2) { transform: translateY(-8px) rotate(.8deg); }
-  .memory-card:nth-child(3) { transform: translateY(8px) rotate(-.5deg); }
-  .memory-card:nth-child(4) { transform: translateY(-3px) rotate(1.1deg); }
   .memory-front { padding: 10px 10px 13px; }
 }
 @media (max-width: 820px) {
@@ -1639,8 +1636,7 @@ h1 em, .story-hero em, .scene-heading h2 span, .reflex-copy h2 span { color: #bc
     aspect-ratio: 3 / 5;
     margin: 0 auto;
   }
-  .memory-card:nth-child(even) { justify-self: end; }
-  .memory-card:nth-child(odd) { justify-self: start; }
+  .memory-card:nth-child(n) { justify-self: center; }
   .memory-front { padding: 11px 11px 15px; }
   .picnic-blanket { min-height: 0; aspect-ratio: 1.12; padding: 22px; }
   .picnic-slot { width: min(100%, 118px); }
@@ -1655,6 +1651,8 @@ h1 em, .story-hero em, .scene-heading h2 span, .reflex-copy h2 span { color: #bc
   .picnic-slot small { font-size: .54rem; }
   .picnic-duck { width: 64px; }
 }
+
+.photo-river .memory-card:nth-child(n) { transform: none; }
 
 /* Let story panels grow with their content on desktop. */
 @media (min-width: 821px) {

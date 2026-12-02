@@ -8,7 +8,7 @@ export default function LegacyScript() {
 
     window.__evaBirthdayLegacyState = 'loading';
     const script = document.createElement('script');
-    script.src = '/legacy.js?v=3';
+    script.src = '/legacy.js?v=4';
     script.async = true;
     script.dataset.evaBirthdayLegacy = 'true';
     script.onload = () => {

@@ -559,11 +559,11 @@ document.querySelectorAll('[data-digit]').forEach((button) => {
 });
 byId('pinDelete').addEventListener('click', () => { pinValue = pinValue.slice(0, -1); renderPin(); });
 byId('unlockButton').addEventListener('click', () => {
-  if (pinValue === '1210') {
+  if (pinValue === '1012') {
     byId('pinError').textContent = 'That’s the one ♡';
     window.setTimeout(() => goTo('story'), 450);
   } else {
-    byId('pinError').textContent = pinValue.length < 4 ? 'Enter all 4 digits first.' : 'Not quite. Clue: your special day, day + month.';
+    byId('pinError').textContent = pinValue.length < 4 ? 'Enter all 4 digits first.' : 'Not quite. Clue: your special day, month + day.';
     pinValue = '';
     renderPin();
   }
